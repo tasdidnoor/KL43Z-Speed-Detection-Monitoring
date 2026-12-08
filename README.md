@@ -70,7 +70,7 @@ scripts/
 ## Build and flash
 
 1. In MCUXpresso IDE, create a new project for the FRDM-KL43Z using the SDK.
-2. Replace the generated `main` source file with `firmware/lab8_speed_monitor.c`.
+2. Replace the generated `main` source file with `firmware/speed_monitor.c`.
 3. Build, then debug to flash the board through the OpenSDA USB port.
 4. Disconnect the IDE's terminal view, since only one program can hold the serial port.
 
