@@ -14,7 +14,7 @@ A lab-scale prototype of a speed-camera-style system built on the NXP FRDM-KL43Z
 5. The ADC reads the potentiometer, which is mapped to a speed limit of about 20 to 100 km/h.
 6. The red LED turns on if the speed exceeds the limit.
 7. The board prints `ID:Speed:SpeedLimit` over serial.
-8. A terminal program saves the output to `SpeedLog.log`, and `Lab8.sh` reads new lines every 10 seconds, computes the fine, and appends `ID:Speed:SpeedLimit:Fine` to `Database.txt`.
+8. A terminal program saves the output to `SpeedLog.log`, and `fine_calc.sh` reads new lines every 10 seconds, computes the fine, and appends `ID:Speed:SpeedLimit:Fine` to `Database.txt`.
 
 ```
 IR sensors + potentiometer
@@ -23,7 +23,7 @@ IR sensors + potentiometer
                                                                         |
                                                                     fine_calc.sh
                                                                         |
-                                                                  Database.txt
+                                                                    Database.txt
 ```
 
 ## Hardware
@@ -86,7 +86,7 @@ cat /dev/ttyACM0 | tee SpeedLog.log
 Then, in the same folder:
 
 ```bash
-chmod +x Lab8.sh
+chmod +x fine_calc.sh
 ./fine_calc.sh
 ```
 
